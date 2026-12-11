@@ -12,6 +12,7 @@ Plug 'fadein/vim-FIGlet'
 Plug 'fadein/vim-legacy'
 Plug 'fadein/vim-markdown'
 Plug 'fadein/vim-clipwrite'
+Plug 'nodecode-ai/nodecode-vim'
 
 "Plug 'guns/vim-sexp'
 "let g:sexp_enable_insert_mode_mappings = 0
