@@ -9,9 +9,11 @@ call plug#begin()
 Plug 'Shougo/unite.vim'
 
 Plug 'fadein/vim-FIGlet'
+Plug 'fadein/vim-clipwrite'
+Plug 'fadein/vim-highlight'
 Plug 'fadein/vim-legacy'
 Plug 'fadein/vim-markdown'
-Plug 'fadein/vim-clipwrite'
+
 Plug 'nodecode-ai/nodecode-vim'
 
 "Plug 'guns/vim-sexp'
